@@ -3,7 +3,7 @@
 </div>
 
 # Hi there, I'm Mehadi Hasan 👋
-**Data Analyst | Python | SQL | Power BI | Excel | Tech Enthusiast**
+**Data Analyst | Python | SQL | Power BI | Excel | Web Developer | Tech Enthusiast**
 
 
 - 🌱 I’m currently learning **many things and i believe we 've to learn everyday.**
@@ -12,22 +12,19 @@
 
 
 🔭 Currently working on: Data Analytics & Automation Projects  
+
 🌱 Learning: Advanced Machine Learning & Cloud (AWS/Azure)  
-💬 Ask me about: SQL, Python, Dashboarding, Career in Data Analytics  
-📫 Reach me: [linkedin.com/in/mehadihasan](your-link) | mehadibd.job@gmail.com
+
+💬 Ask me about: SQL, Python, javascript, Dashboarding, Career in Data Analytics  
+
+📫 Reach me: [linkedin.com/in/mehadihasan1998]| mehadihasan.phy@gmail.com
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-### 📊 GitHub Stats
-![Mehadi's GitHub stats](https://github-readme-stats.vercel.app/api?username=MehadiHasan&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MehadiHasan&layout=compact&theme=dark&hide_border=true)
-
-⚡ Fun fact: I turn coffee into insights ☕ → 📈
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white
 
 
 ### :hammer_and_wrench: Languages and Tools :
@@ -55,12 +52,10 @@
 
 
 
+⚡ Fun fact: I turn coffee into insights ☕ → 📈
 
 
-
-
-
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mehadi-hasan98&theme=highcontrast" alt="mehadi-hasan98" /></p>
-
+### 📊 GitHub Stats
+![Mehadi's GitHub stats](https://github-readme-stats.vercel.app/api?username=MehadiHasan&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MehadiHasan&layout=compact&theme=dark&hide_border=true)
 
