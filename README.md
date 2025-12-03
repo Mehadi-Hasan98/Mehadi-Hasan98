@@ -2,37 +2,14 @@
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
 </div>
 
+# Hi there, I'm Mehadi Hasan 👋
+**Data Analyst | Python | SQL | Power BI | Excel | Tech Enthusiast**
 
-
-
-<h1 align="center">Hi 👋, I'm Mehadi Hasan</h1>
-
-
-
-
-
-
-### :man_technologist: About Me :
-I am a Front End Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Bangladesh.
-
-
-- 🔭 I’m currently working on **some awesome projects.**
 
 - 🌱 I’m currently learning **many things and i believe we 've to learn everyday.**
 
 - 👯 I’m looking to collaborate on **Github**
 
-- 👨‍💻 All of my projects are available at [https://mehadi-hasan.netlify.app](https://mehadi-hasan.netlify.app)
-
-- 💬 Ask me about **web development**
-
-- 📫 How to reach me **mehadihasan.phy@gmail.com**
-
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1M8sXCwbZCftwqDcIX1epSksN9-ZL62L0/view?usp=sharing](https://drive.google.com/file/d/1M8sXCwbZCftwqDcIX1epSksN9-ZL62L0/view?usp=sharing)
-
-# Hi there, I'm Mehadi Hasan 👋
-**Data Analyst | Python | SQL | Power BI | Excel | Tech Enthusiast**
 
 🔭 Currently working on: Data Analytics & Automation Projects  
 🌱 Learning: Advanced Machine Learning & Cloud (AWS/Azure)  
@@ -81,18 +58,9 @@ I am a Front End Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmT
 
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mehadi-Hasan98&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-
-
-
-![Mehadi's GitHub stats](https://github-readme-stats.vercel.app/api?username=mehadi-hasan98&show_icons=true&theme=tokyonight)
 
 
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mehadi-hasan98&theme=highcontrast" alt="mehadi-hasan98" /></p>
-
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=Mehadi-Hasan98)  
 
 
