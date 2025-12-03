@@ -17,14 +17,17 @@
 
 💬 Ask me about: SQL, Python, javascript, Dashboarding, Career in Data Analytics  
 
-📫 Reach me: [linkedin.com/in/mehadihasan1998]| mehadihasan.phy@gmail.com
+📫 Reach me: [linkedin.com/in/mehadihasan1998] mehadihasan.phy@gmail.com
+
+⚡ Fun fact: I turn coffee into insights ☕ → 📈
+
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
 
 ### :hammer_and_wrench: Languages and Tools :
@@ -52,7 +55,7 @@
 
 
 
-⚡ Fun fact: I turn coffee into insights ☕ → 📈
+
 
 
 ### 📊 GitHub Stats
