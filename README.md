@@ -63,7 +63,5 @@
 
 
 
-### 📊 GitHub Stats
-![Mehadi's GitHub stats](https://github-readme-stats.vercel.app/api?username=MehadiHasan&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MehadiHasan&layout=compact&theme=dark&hide_border=true)
+
 
