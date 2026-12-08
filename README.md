@@ -56,6 +56,28 @@
 
 
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/synaptix-logo.png" alt="Synaptix AI Lab" width="160" />
+
+# SYNAPTIX AI LAB
+**Personal Research & Applied Intelligence Workspace**
+
+![Status](https://img.shields.io/badge/LAB_STATUS-ACTIVE-00F0FF?style=for-the-badge&labelColor=080A12)
+![Focus](https://img.shields.io/badge/FOCUS-DATA_SCIENCE_%26_OPS_ANALYTICS-7C3AED?style=for-the-badge&labelColor=080A12)
+![Architecture](https://img.shields.io/badge/SYSTEMS-FULL--STACK_%26_CLOUD-1A66FF?style=for-the-badge&labelColor=080A12)
+
+---
+
+| 🛰️ **Research Domain** | ⚙️ **Core Stack** | 🚀 **Active Systems** |
+| :--- | :--- | :--- |
+| • Operations & QA Analytics<br>• Predictive Data Modeling<br>• Real-Time Telemetry Pipelines<br>• Autonomous Web Dashboards | `Python` `SQL` `JavaScript`<br>`Firebase` `Apps Script`<br>`HTML5 / CSS3` `Netlify` | • **Data Entry Performance Center**<br>• **Pathao ISD/OSD Hub Analytics**<br>• **Shuvo's Multiverse OS** |
+
+</div>
+
+
+
+
 
 
 ### 📊 GitHub Stats
