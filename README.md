@@ -56,12 +56,6 @@
 
 
 
-<div align="center">
-  <img src="./synaptix-logo.png" alt="Synaptix AI Lab" width="180" />
-  <br><br>
-  <img src="./synaptix-card.svg" alt="Synaptix AI Lab Overview Card" width="100%" />
-</div>
-
 
 
 
