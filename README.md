@@ -54,9 +54,8 @@
 
 
 <div align="center">
-  <img src="./synaptix-readme-card.png" alt="Synaptix AI Lab" width="100%" />
+  <img src="./synaptix-readme-card.jpeg" alt="Synaptix AI Lab" width="100%" />
 </div>
-
 
 
 
